@@ -1,0 +1,9 @@
+# Documentos internos - nao publicar
+AUDITORIA-EDITORIAL.md
+checklist-pre-adsense.md
+relatorio-diretrizes-google.md
+*.lnk
+
+# Arquivos do Windows
+Thumbs.db
+desktop.ini
